@@ -1136,7 +1136,10 @@
         }
 
         // Insertar antes del contenedor de dropdown "+ Agregar especialidad"
-        if (dom.dropdownContainerAgregarEspecialidad) {
+        if (
+          dom.dropdownContainerAgregarEspecialidad &&
+          dom.dropdownContainerAgregarEspecialidad.parentNode === dom.contenedorChipsEspecialidades
+        ) {
           dom.contenedorChipsEspecialidades.insertBefore(chip, dom.dropdownContainerAgregarEspecialidad);
         } else {
           dom.contenedorChipsEspecialidades.appendChild(chip);
